@@ -1,0 +1,8 @@
+{
+  "description": "h1 — Diagonal gradient detector (135° direction)",
+  "kernel": [
+    [-1, -1,  0],
+    [-1,  0,  1],
+    [ 0,  1,  1]
+  ]
+}
